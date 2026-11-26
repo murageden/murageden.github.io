@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://murageden.github.io/sitemap.xml
